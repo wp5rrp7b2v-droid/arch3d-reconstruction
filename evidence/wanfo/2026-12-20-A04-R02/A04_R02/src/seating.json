@@ -1,0 +1,38 @@
+{
+  "note": "Temporary 40-piece trial only. Both recess choices fit this geometry. The submitted model retains the continuous R01-type recess. No strength or historical inference.",
+  "north_top_YZ_fen": [
+    [
+      695.0,
+      162.07485961914062
+    ],
+    [
+      705.0,
+      157.8998565673828
+    ]
+  ],
+  "south_top_YZ_fen": [
+    [
+      -5.0,
+      157.46104431152344
+    ],
+    [
+      5.0,
+      161.67262268066406
+    ]
+  ],
+  "unchanged_northern_rafter_contacts": 27,
+  "south_approved_appearance_unchanged": true,
+  "preserved_contact_counts": {
+    "identical": 1461,
+    "reduced": 1,
+    "new": 8
+  },
+  "selected_mm2": 812292.3,
+  "local_control_mm2": 840383.1,
+  "before_mm2": 919973.7,
+  "alternate_contacts": 61,
+  "alternate_overlaps": 0.0,
+  "alternate_blocked": [],
+  "alternate_reached": 40,
+  "passed": true
+}

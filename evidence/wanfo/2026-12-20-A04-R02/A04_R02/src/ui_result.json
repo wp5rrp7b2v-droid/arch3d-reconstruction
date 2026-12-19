@@ -1,0 +1,29 @@
+[
+ {
+  "viewport": [
+   390,
+   844
+  ],
+  "tested": "version, views, dou only, layers, exploded, selection, full length, adjacent, tap/click, rotate",
+  "external_requests": 0,
+  "errors": []
+ },
+ {
+  "viewport": [
+   1280,
+   840
+  ],
+  "tested": "version, views, dou only, layers, exploded, selection, full length, adjacent, tap/click, rotate",
+  "external_requests": 0,
+  "errors": []
+ },
+ {
+  "viewport": [
+   320,
+   680
+  ],
+  "tested": "version, views, dou only, layers, exploded, selection, full length, adjacent, tap/click, rotate",
+  "external_requests": 0,
+  "errors": []
+ }
+]

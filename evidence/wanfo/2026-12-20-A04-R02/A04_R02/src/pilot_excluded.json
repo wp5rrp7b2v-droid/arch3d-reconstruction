@@ -1,0 +1,52 @@
+{
+  "X_NP02": [
+    "E_NP01",
+    "W_NP01"
+  ],
+  "X_NF01": [
+    "E_ND21E",
+    "E_ND21W",
+    "E_ND20O",
+    "W_ND21E",
+    "W_ND21W",
+    "W_ND20O"
+  ],
+  "X_NF02": [
+    "E_ND30O",
+    "W_ND30O"
+  ],
+  "X_NF03": [
+    "E_ND40O",
+    "W_ND40O"
+  ],
+  "X_NF04": [
+    "E_ND40S",
+    "E_ND41SE",
+    "E_ND41SW",
+    "E_NY02",
+    "W_ND40S",
+    "W_ND41SE",
+    "W_ND41SW",
+    "W_NY02"
+  ],
+  "X_NF05": [
+    "E_ND40N",
+    "E_ND41NE",
+    "E_ND41NW",
+    "W_ND40N",
+    "W_ND41NE",
+    "W_ND41NW"
+  ],
+  "X_NF06": [
+    "E_ND60",
+    "W_ND60"
+  ],
+  "X_NF07": [
+    "E_NDA",
+    "W_NDA"
+  ],
+  "X_NF08": [
+    "E_B02",
+    "W_B02"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "insertion_only_clash_mm3": {
+    "NI_D4LW": 0.0,
+    "NI_D4LE": 0.0,
+    "NI_D5W": 3296276.5287,
+    "NI_D5E": 3296276.5287
+  },
+  "fields": {
+    "X_NF03": {
+      "profile": 105,
+      "removed_fen3": 547.362845141608
+    },
+    "X_NF06": {
+      "profile": 58,
+      "removed_fen3": 547.3628451416225
+    },
+    "X_NF08": {
+      "previous_rebate_halfspan": 8.5,
+      "trial_halfspan": 31.5,
+      "seat": 138,
+      "removed_fen3": 3220.0000000001746
+    }
+  }
+}

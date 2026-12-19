@@ -1,0 +1,144 @@
+{
+  "scale_ok": true,
+  "table": [
+    {
+      "label": "瓜子栱半露长",
+      "observed_mm": 364,
+      "trial_fen": 24.0,
+      "trial_mm": 367.2,
+      "trial_minus_observed_mm": 3.2,
+      "other_mm": 420.75
+    },
+    {
+      "label": "慢栱半露长",
+      "observed_mm": 730,
+      "trial_fen": 47.5,
+      "trial_mm": 726.75,
+      "trial_minus_observed_mm": -3.25,
+      "other_mm": 742.05
+    },
+    {
+      "label": "令栱按半露长解释",
+      "observed_mm": 371,
+      "trial_fen": 24.0,
+      "trial_mm": 367.2,
+      "trial_minus_observed_mm": -3.8,
+      "other_mm": null
+    },
+    {
+      "label": "一二总出跳 R",
+      "observed_mm": 735,
+      "trial_fen": 48.0,
+      "trial_mm": 734.4,
+      "trial_minus_observed_mm": -0.6,
+      "other_mm": null
+    },
+    {
+      "label": "一二总出跳 L",
+      "observed_mm": 739,
+      "trial_fen": 48.0,
+      "trial_mm": 734.4,
+      "trial_minus_observed_mm": -4.6,
+      "other_mm": null
+    }
+  ],
+  "elevation03": {
+    "column_axes_px": [
+      67.5,
+      586.5
+    ],
+    "centre_px": 327.5,
+    "px_per_fen": 1.789655172413793,
+    "rows_px": {
+      "47": [
+        286.5,
+        327.5,
+        369
+      ],
+      "68": [
+        244.5,
+        327.5,
+        411
+      ]
+    },
+    "rows_fen": {
+      "47": [
+        -22.909,
+        0.0,
+        23.189
+      ],
+      "68": [
+        -46.378,
+        0.0,
+        46.657
+      ]
+    },
+    "crop": "north03.png",
+    "y_bands_px": {
+      "47": [
+        115,
+        129
+      ],
+      "68": [
+        77,
+        90
+      ]
+    },
+    "upper": "Upper two rows hidden by tile eaves. Do not extrapolate.",
+    "abs_error_fen": {
+      "47": [
+        0.091,
+        0.0,
+        0.189
+      ],
+      "68": [
+        0.378,
+        0.0,
+        0.657
+      ]
+    }
+  },
+  "unit_mm": 15.3,
+  "scope": "One central intercolumnar bracket, north eaves. Upper geometry is inferred.",
+  "section_mm": {
+    "Hua1": [
+      223,
+      155
+    ],
+    "Hua2": [
+      209,
+      158
+    ],
+    "Gua": [
+      201,
+      null
+    ],
+    "Man": [
+      219,
+      null
+    ],
+    "Ling": [
+      220,
+      155
+    ],
+    "Yacao": [
+      209,
+      156
+    ]
+  },
+  "section_trial_mm": [
+    214.2,
+    153.0
+  ],
+  "section_limit": "Measure of individual members, not a section of the two upper returns. Kept normalized.",
+  "full_depth_mm": 10710.0,
+  "first_and_second_jump_R_L_mm": [
+    735,
+    739
+  ],
+  "first_and_second_jump_south_R_L_mm": [
+    727,
+    726
+  ],
+  "source_pdf": "94c2fedef64fd81ce225e04da4757d33ada34b9413b01baaf023fa72baed3472"
+}
