@@ -1,0 +1,36 @@
+{
+ "E_B01": [
+  "X_NF01",
+  "E_NG02N",
+  "E_NH02"
+ ],
+ "W_B01": [
+  "X_NF01",
+  "W_NG02N",
+  "W_NH02"
+ ],
+ "E_B02": [
+  "E_ND62",
+  "X_NF06",
+  "E_NA01",
+  "E_NA02",
+  "E_JL",
+  "X_JF",
+  "E_JR",
+  "E_NJL",
+  "X_NJF",
+  "E_NJR"
+ ],
+ "W_B02": [
+  "W_ND62",
+  "X_NF06",
+  "W_NA01",
+  "W_NA02",
+  "W_JL",
+  "X_JF",
+  "W_JR",
+  "W_NJL",
+  "X_NJF",
+  "W_NJR"
+ ]
+}

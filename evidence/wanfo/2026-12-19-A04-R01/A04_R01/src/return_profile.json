@@ -1,0 +1,18 @@
+{
+  "fit": [
+    14.384647,
+    7.559653
+  ],
+  "broad_right": {
+    "mean_abs_fen": 0.1794,
+    "max_abs_fen": 0.418
+  },
+  "broad_left": {
+    "mean_abs_fen": 0.4882,
+    "max_abs_fen": 2.584
+  },
+  "short_both_visible_only": {
+    "mean_abs_fen": 0.3165,
+    "max_abs_fen": 0.5979
+  }
+}

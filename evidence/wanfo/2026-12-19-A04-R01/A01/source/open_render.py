@@ -1,0 +1,35 @@
+import bpy,json,sys
+from pathlib import Path
+s=bpy.context.scene
+args=sys.argv[sys.argv.index('--')+1:]
+ob={o['ID']:o for o in s.objects if o.type=='MESH'}
+if 'check' in args:
+ orig=json.loads(Path('stock.json').read_text())
+ assert set(orig)==set(ob)
+ for k,o in ob.items():
+    assert len(o.modifiers)==0 and all(len(p.vertices)==3 for p in o.data.polygons)
+    orig[k]['v']=[list(o.matrix_world@v.co)for v in o.data.vertices]
+    orig[k]['f']=[list(p.vertices)for p in o.data.polygons]
+ Path('reopen.json').write_text(json.dumps(orig,ensure_ascii=False))
+for a in args:
+ if a=='check':continue
+ idx,out,w,h,smp=a.split(':')
+ s.camera=next(o for o in s.objects if o.type=='CAMERA' and o.name.startswith(idx))
+ for k,o in ob.items():o.hide_render=idx=='06' and o['序号']>18
+ s.render.resolution_x=int(w);s.render.resolution_y=int(h)
+ s.cycles.samples=int(smp);s.render.filepath=str(Path(out+'.png').resolve())
+ import os
+ if os.getenv('OIDN_PY'):
+    import subprocess,numpy as np
+    s.render.image_settings.file_format='OPEN_EXR';s.render.image_settings.color_depth='32';s.render.filepath=str(Path('stage.exr').resolve())
+    bpy.ops.render.render(write_still=True)
+    img=bpy.data.images.load(s.render.filepath,check_existing=False)
+    W,H=img.size;buf=np.empty((H,W,4),np.float32);img.pixels.foreach_get(buf.ravel())
+    np.save('raw.npy',buf)
+    subprocess.run([os.environ['OIDN_PY'],'clean.py'],check=True)
+    buf[:,:,:3]=np.load('smooth.npy');img.pixels.foreach_set(buf.ravel());img.update()
+    s.render.image_settings.file_format='PNG';s.render.image_settings.color_depth='8'
+    img.save_render(str(Path(out+'.png').resolve()),scene=s);bpy.data.images.remove(img)
+    for fn in ('stage.exr','raw.npy','smooth.npy'):Path(fn).unlink(missing_ok=True)
+ else:
+    bpy.ops.render.render(write_still=True)

@@ -1,0 +1,24 @@
+{
+  "insertion_only_clash_mm3": {
+    "I_D4LW": 0.0,
+    "I_D4LE": 0.0,
+    "I_D5W": 3296276.5287,
+    "I_D5E": 3296276.5287
+  },
+  "fields": {
+    "X_F03": {
+      "profile": 105,
+      "removed_fen3": 547.3628451415789
+    },
+    "X_F06": {
+      "profile": 58,
+      "removed_fen3": 547.3628451415716
+    },
+    "X_F08": {
+      "previous_rebate_halfspan": 8.5,
+      "trial_halfspan": 31.5,
+      "seat": 138,
+      "removed_fen3": 3219.9999999999854
+    }
+  }
+}
