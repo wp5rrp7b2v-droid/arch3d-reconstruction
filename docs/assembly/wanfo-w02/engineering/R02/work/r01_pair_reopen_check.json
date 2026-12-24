@@ -1,0 +1,2174 @@
+{
+  "input": "r01_pair_reopen.json",
+  "unchanged": 1695,
+  "new_count": 2,
+  "tested_pairs": 3391,
+  "common_xy": 95,
+  "contacts": [
+    {
+      "lower": "NW_B2",
+      "upper": "A15R01_LOWER_GAUGE",
+      "area_mm2": 101553.41565987948,
+      "gap_mm": 0.0
+    },
+    {
+      "lower": "NW_C2",
+      "upper": "A15R01_LOWER_GAUGE",
+      "area_mm2": 24694.38945932549,
+      "gap_mm": 0.0
+    }
+  ],
+  "new_overlap_count": 25,
+  "overlaps": [
+    {
+      "a": "W_B01",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -428.40000000000043,
+        "max_gap_mm": -275.40000000000003,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5493.470009569268
+      },
+      "b_a": {
+        "min_gap_mm": -386.1999824523926,
+        "max_gap_mm": -217.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5493.47000956927
+      },
+      "volume_mm3": 1727772.2581396953
+    },
+    {
+      "a": "T10N_F05",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -149.30001754760744,
+        "max_gap_mm": -149.30001754760744,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5092.597643290803
+      },
+      "b_a": {
+        "min_gap_mm": -389.8999649047852,
+        "max_gap_mm": -389.8999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5092.597643290759
+      },
+      "volume_mm3": 760324.9175062178
+    },
+    {
+      "a": "A12F05",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -149.30001754760744,
+        "max_gap_mm": -149.30001754760744,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5092.597643290759
+      },
+      "b_a": {
+        "min_gap_mm": -389.8999649047852,
+        "max_gap_mm": -389.8999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5092.597643290803
+      },
+      "volume_mm3": 760324.9175062178
+    },
+    {
+      "a": "NW_D2BN",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -61.2,
+        "max_gap_mm": 61.2,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32045.930858035925
+      },
+      "b_a": {
+        "min_gap_mm": -432.0999824523926,
+        "max_gap_mm": -324.9999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32045.930858035914
+      },
+      "volume_mm3": 297949.4319550785
+    },
+    {
+      "a": "NW_XF01",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -214.20000000000002,
+        "max_gap_mm": -107.10000000000001,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.1412650649
+      },
+      "b_a": {
+        "min_gap_mm": -324.9999824523926,
+        "max_gap_mm": -324.9999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.14126506491
+      },
+      "volume_mm3": 3121249.7953967056
+    },
+    {
+      "a": "NW_YF01",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -214.20000000000002,
+        "max_gap_mm": -214.20000000000002,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.14126506503
+      },
+      "b_a": {
+        "min_gap_mm": -324.9999824523926,
+        "max_gap_mm": -217.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265065016
+      },
+      "volume_mm3": 3121249.795396726
+    },
+    {
+      "a": "NW_XF02",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -535.5,
+        "max_gap_mm": -390.15000000000003,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064878
+      },
+      "b_a": {
+        "min_gap_mm": -3.6999824523925784,
+        "max_gap_mm": -3.6999824523925784,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.14126506491
+      },
+      "volume_mm3": 75254.46577747496
+    },
+    {
+      "a": "NW_YF02",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -535.5,
+        "max_gap_mm": -459.0,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064885
+      },
+      "b_a": {
+        "min_gap_mm": -3.6999824523925784,
+        "max_gap_mm": 65.15001754760742,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265065016
+      },
+      "volume_mm3": 32575.3145446714
+    },
+    {
+      "a": "NW_XF03",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -210.50001754760743,
+        "max_gap_mm": -65.15001754760742,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.824462890676
+      },
+      "b_a": {
+        "min_gap_mm": -328.6999649047852,
+        "max_gap_mm": -328.6999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289057
+      },
+      "volume_mm3": 2115050.269537559
+    },
+    {
+      "a": "NW_YF03",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -210.50001754760743,
+        "max_gap_mm": -134.00001754760743,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289049
+      },
+      "b_a": {
+        "min_gap_mm": -328.6999649047852,
+        "max_gap_mm": -259.84996490478517,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 2216055.9707562258
+    },
+    {
+      "a": "NW_XF05",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -149.30001754760744,
+        "max_gap_mm": -3.950017547607422,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35153.05128249056
+      },
+      "b_a": {
+        "min_gap_mm": -389.8999649047852,
+        "max_gap_mm": -389.8999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35153.0512824905
+      },
+      "volume_mm3": 1410865.7126978445
+    },
+    {
+      "a": "NW_YF05",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -149.30001754760744,
+        "max_gap_mm": -72.80001754760742,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35153.05128249048
+      },
+      "b_a": {
+        "min_gap_mm": -389.8999649047852,
+        "max_gap_mm": -321.04996490478516,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35153.05128249051
+      },
+      "volume_mm3": 3021117.6453534183
+    },
+    {
+      "a": "NW_XF06",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -531.8000175476075,
+        "max_gap_mm": -424.70001754760744,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "b_a": {
+        "min_gap_mm": -7.399964904785157,
+        "max_gap_mm": -7.399964904785157,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 148908.1948105425
+    },
+    {
+      "a": "NW_YF06",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -531.8000175476075,
+        "max_gap_mm": -531.8000175476075,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.824462890563
+      },
+      "b_a": {
+        "min_gap_mm": -7.399964904785157,
+        "max_gap_mm": 99.70003509521484,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 63769.70963038638
+    },
+    {
+      "a": "NW_R1X",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -153.0,
+        "max_gap_mm": -45.900000000000006,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413925
+      },
+      "b_a": {
+        "min_gap_mm": -386.1999824523926,
+        "max_gap_mm": -171.99998245239433,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.858764139244
+      },
+      "volume_mm3": 2515506.894112623
+    },
+    {
+      "a": "NW_I3XM",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -321.3,
+        "max_gap_mm": -321.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 165.35799207620522
+      },
+      "b_a": {
+        "min_gap_mm": -74.03239287180757,
+        "max_gap_mm": -64.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 165.357992076195
+      },
+      "volume_mm3": 10617.78202874127
+    },
+    {
+      "a": "NW_R2X",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -474.3,
+        "max_gap_mm": -367.20000000000005,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413925
+      },
+      "b_a": {
+        "min_gap_mm": -64.89998245239258,
+        "max_gap_mm": 149.30001754760568,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413932
+      },
+      "volume_mm3": 2190973.2900001295
+    },
+    {
+      "a": "NW_R1Y",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -153.0,
+        "max_gap_mm": -113.22002334594727,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413887
+      },
+      "b_a": {
+        "min_gap_mm": -386.1999824523926,
+        "max_gap_mm": -171.99998245239607,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413886
+      },
+      "volume_mm3": 3927386.1805277937
+    },
+    {
+      "a": "NW_I3YM",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -321.3,
+        "max_gap_mm": -321.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 165.35799207615105
+      },
+      "b_a": {
+        "min_gap_mm": -74.0322290506469,
+        "max_gap_mm": -64.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 165.35799207615074
+      },
+      "volume_mm3": 10617.765644303288
+    },
+    {
+      "a": "NW_R2Y",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -474.3,
+        "max_gap_mm": -434.52002334594727,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413887
+      },
+      "b_a": {
+        "min_gap_mm": -64.89998245239258,
+        "max_gap_mm": 149.30001754760394,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413886
+      },
+      "volume_mm3": 693735.6933784828
+    },
+    {
+      "a": "NW_I3B",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -321.3,
+        "max_gap_mm": -260.1,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49388.79081285306
+      },
+      "b_a": {
+        "min_gap_mm": -171.99998245239257,
+        "max_gap_mm": -64.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49388.79081285302
+      },
+      "volume_mm3": 3727433.099795045
+    },
+    {
+      "a": "NW_C3",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -321.3,
+        "max_gap_mm": -321.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.38945932549
+      },
+      "b_a": {
+        "min_gap_mm": -110.79998245239258,
+        "max_gap_mm": -3.699982452390839,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.38945932548
+      },
+      "volume_mm3": 1714741.5372984451
+    },
+    {
+      "a": "NW_C6",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -378.80001754760747,
+        "max_gap_mm": -317.6000175476074,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.416577900676
+      },
+      "b_a": {
+        "min_gap_mm": -114.49996490478516,
+        "max_gap_mm": -7.399964904783417,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.41657790065
+      },
+      "volume_mm3": 1724367.8175254853
+    },
+    {
+      "a": "NW_BA1",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -302.3000175476083,
+        "max_gap_mm": 110.79998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 164581.68662354007
+      },
+      "b_a": {
+        "min_gap_mm": -526.0618172831834,
+        "max_gap_mm": -219.89092483520508,
+        "contact_mm2": 0.0,
+        "projection_mm2": 164581.68662354007
+      },
+      "volume_mm3": 29156922.987685416
+    },
+    {
+      "a": "NW_BA2",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -302.3000175476074,
+        "max_gap_mm": -172.1946429669857,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102626.5488908411
+      },
+      "b_a": {
+        "min_gap_mm": -220.06088344529272,
+        "max_gap_mm": -67.10162189528346,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102626.5488908411
+      },
+      "volume_mm3": 11130786.64530229
+    }
+  ],
+  "blocked": [
+    [
+      "W_B01",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "T10N_F05",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "A12F05",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "NW_D2BN",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_XF01",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_YF01",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_XF02",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_YF02",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_XF03",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "NW_YF03",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "NW_XF05",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "NW_YF05",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "NW_XF06",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "NW_YF06",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "NW_R1X",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_I3XM",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_R2X",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_R1Y",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_I3YM",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_R2Y",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_I3B",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_C3",
+      "A15R01_LOWER_GAUGE"
+    ],
+    [
+      "NW_C6",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "NW_BA1",
+      "A15R01_UPPER_GAUGE"
+    ],
+    [
+      "NW_BA2",
+      "A15R01_UPPER_GAUGE"
+    ]
+  ],
+  "minimum_upward_shift_mm": 3253.116762771047,
+  "trial_reachable": [
+    "A15R01_LOWER_GAUGE"
+  ],
+  "max_volume_mm3": 29156922.987685416,
+  "inherited_overlaps": 288,
+  "all_projected_pairs": [
+    {
+      "a": "W_B01",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -428.40000000000043,
+        "max_gap_mm": -275.40000000000003,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5493.470009569268
+      },
+      "b_a": {
+        "min_gap_mm": -386.1999824523926,
+        "max_gap_mm": -217.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5493.47000956927
+      },
+      "volume_mm3": 1727772.2581396953
+    },
+    {
+      "a": "W_B01",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 217.89998245239215,
+        "max_gap_mm": 370.8999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5389.154991078968
+      },
+      "b_a": {
+        "min_gap_mm": -1032.4999649047852,
+        "max_gap_mm": -864.1999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5389.154991078951
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "W_B03",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -1999.5360260009766,
+        "max_gap_mm": -1989.0,
+        "contact_mm2": 0.0,
+        "projection_mm2": 27.751911255665565
+      },
+      "b_a": {
+        "min_gap_mm": 1403.9000175476074,
+        "max_gap_mm": 1403.9000175476074,
+        "contact_mm2": 0.0,
+        "projection_mm2": 27.751911255665497
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "W_B03",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -1351.8217460632325,
+        "max_gap_mm": -1342.7000175476076,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20.801482778190575
+      },
+      "b_a": {
+        "min_gap_mm": 757.6000350952149,
+        "max_gap_mm": 757.6000350952149,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20.80148277819157
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NS01",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -2917.8479949845273,
+        "max_gap_mm": -2675.4073352973533,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32427.09430845286
+      },
+      "b_a": {
+        "min_gap_mm": 2302.02267864882,
+        "max_gap_mm": 2544.463186529033,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32427.094308452757
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NS01",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -2270.797968013598,
+        "max_gap_mm": -2029.8573889088009,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32082.173745270033
+      },
+      "b_a": {
+        "min_gap_mm": 1656.4727329818056,
+        "max_gap_mm": 1897.4131586489482,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32082.173745270116
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NS02",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -3047.698438940102,
+        "max_gap_mm": -2805.2577933883153,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32427.0985268164
+      },
+      "b_a": {
+        "min_gap_mm": 2431.8731042584654,
+        "max_gap_mm": 2674.3136304846075,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32427.098526816328
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NS02",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -2400.6484027962065,
+        "max_gap_mm": -2159.7078561727258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32082.173745270084
+      },
+      "b_a": {
+        "min_gap_mm": 1786.3231677644144,
+        "max_gap_mm": 2027.2635934315565,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32082.173745270105
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NS03",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -3177.5488828956754,
+        "max_gap_mm": -2935.1082514792743,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32427.10274517996
+      },
+      "b_a": {
+        "min_gap_mm": 2561.7235298681103,
+        "max_gap_mm": 2804.164074440182,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32427.10274517996
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NS03",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -2530.4988375788157,
+        "max_gap_mm": -2289.5583234366536,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32082.173745270073
+      },
+      "b_a": {
+        "min_gap_mm": 1916.1736025470236,
+        "max_gap_mm": 2157.1140282141646,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32082.173745270065
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NS04",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -3253.116762771047,
+        "max_gap_mm": -3064.958709570229,
+        "contact_mm2": 0.0,
+        "projection_mm2": 19849.35756914778
+      },
+      "b_a": {
+        "min_gap_mm": 2691.573955477754,
+        "max_gap_mm": 2869.319877250109,
+        "contact_mm2": 0.0,
+        "projection_mm2": 19849.35756914778
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NS04",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -2606.816877235745,
+        "max_gap_mm": -2419.4087907005787,
+        "contact_mm2": 0.0,
+        "projection_mm2": 19662.51704654854
+      },
+      "b_a": {
+        "min_gap_mm": 2046.0240373296315,
+        "max_gap_mm": 2222.269826421321,
+        "contact_mm2": 0.0,
+        "projection_mm2": 19662.517046548488
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "L9_NC",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 826.1999999999991,
+        "max_gap_mm": 1086.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 41891.33552521284
+      },
+      "b_a": {
+        "min_gap_mm": -4578.399982452393,
+        "max_gap_mm": -4578.399982452393,
+        "contact_mm2": 0.0,
+        "projection_mm2": 41891.33552521283
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "L9_NC",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 1472.4999824523918,
+        "max_gap_mm": 1732.5999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 41472.52807799244
+      },
+      "b_a": {
+        "min_gap_mm": -5224.699964904786,
+        "max_gap_mm": -5224.699964904786,
+        "contact_mm2": 0.0,
+        "projection_mm2": 41472.528077992385
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "L9_NT",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 826.2,
+        "max_gap_mm": 948.6,
+        "contact_mm2": 0.0,
+        "projection_mm2": 14237.398880568606
+      },
+      "b_a": {
+        "min_gap_mm": -1411.2999824523927,
+        "max_gap_mm": -1411.2999824523927,
+        "contact_mm2": 0.0,
+        "projection_mm2": 14237.398880568502
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "L9_NT",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 1472.4999824523927,
+        "max_gap_mm": 1594.8999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 14085.977124023393
+      },
+      "b_a": {
+        "min_gap_mm": -2057.5999649047853,
+        "max_gap_mm": -2057.5999649047853,
+        "contact_mm2": 0.0,
+        "projection_mm2": 14085.977124023393
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "L9_WT",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 826.2,
+        "max_gap_mm": 826.2,
+        "contact_mm2": 0.0,
+        "projection_mm2": 14237.398880568533
+      },
+      "b_a": {
+        "min_gap_mm": -1411.2999824523927,
+        "max_gap_mm": -1273.5999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 14237.398880568535
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "L9_WT",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 1472.4999824523927,
+        "max_gap_mm": 1472.4999824523927,
+        "contact_mm2": 0.0,
+        "projection_mm2": 14085.977124023486
+      },
+      "b_a": {
+        "min_gap_mm": -2057.5999649047853,
+        "max_gap_mm": -1919.8999649047853,
+        "contact_mm2": 0.0,
+        "projection_mm2": 14085.977124023486
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "T10N_F05",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -795.6,
+        "max_gap_mm": -795.6,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5236.289299118945
+      },
+      "b_a": {
+        "min_gap_mm": 256.40001754760743,
+        "max_gap_mm": 256.40001754760743,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5236.289299118933
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "T10N_F05",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -149.30001754760744,
+        "max_gap_mm": -149.30001754760744,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5092.597643290803
+      },
+      "b_a": {
+        "min_gap_mm": -389.8999649047852,
+        "max_gap_mm": -389.8999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5092.597643290759
+      },
+      "volume_mm3": 760324.9175062178
+    },
+    {
+      "a": "A12F05",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -795.6,
+        "max_gap_mm": -795.6,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5236.289299119288
+      },
+      "b_a": {
+        "min_gap_mm": 256.40001754760743,
+        "max_gap_mm": 256.40001754760743,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5236.28929911929
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "A12F05",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -149.30001754760744,
+        "max_gap_mm": -149.30001754760744,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5092.597643290759
+      },
+      "b_a": {
+        "min_gap_mm": -389.8999649047852,
+        "max_gap_mm": -389.8999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 5092.597643290803
+      },
+      "volume_mm3": 760324.9175062178
+    },
+    {
+      "a": "NW_D00",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 520.2,
+        "max_gap_mm": 642.6,
+        "contact_mm2": 0.0,
+        "projection_mm2": 54098.361300503784
+      },
+      "b_a": {
+        "min_gap_mm": -1151.1999824523925,
+        "max_gap_mm": -967.5999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 54098.361300503624
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_D00",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 1166.4999824523927,
+        "max_gap_mm": 1288.8999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 53614.728299092094
+      },
+      "b_a": {
+        "min_gap_mm": -1797.4999649047852,
+        "max_gap_mm": -1613.8999649047853,
+        "contact_mm2": 0.0,
+        "projection_mm2": 53614.72829909201
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_X1",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 428.40000000000003,
+        "max_gap_mm": 573.75,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20600.617438387442
+      },
+      "b_a": {
+        "min_gap_mm": -967.5999824523926,
+        "max_gap_mm": -753.3999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20600.61743838747
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_X1",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 1074.6999824523925,
+        "max_gap_mm": 1220.0499824523927,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20369.158196946937
+      },
+      "b_a": {
+        "min_gap_mm": -1613.8999649047853,
+        "max_gap_mm": -1399.6999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20369.158196946933
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_Y1",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 428.39999991450463,
+        "max_gap_mm": 504.90000000000003,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20600.62240974483
+      },
+      "b_a": {
+        "min_gap_mm": -967.5999824523926,
+        "max_gap_mm": -753.3999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20600.62240974487
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_Y1",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 1074.6999823668973,
+        "max_gap_mm": 1151.1999824523925,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20369.16316830427
+      },
+      "b_a": {
+        "min_gap_mm": -1613.8999649047853,
+        "max_gap_mm": -1399.6999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20369.163168304283
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_B1",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 321.29999999999825,
+        "max_gap_mm": 642.600000911951,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102945.07978840686
+      },
+      "b_a": {
+        "min_gap_mm": -967.5999824523926,
+        "max_gap_mm": -646.2999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102945.07978840687
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_B1",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 967.5999824523909,
+        "max_gap_mm": 1288.8999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102945.07978315871
+      },
+      "b_a": {
+        "min_gap_mm": -1613.8999649047853,
+        "max_gap_mm": -1292.599964904785,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102945.0797831587
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_D1BN",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 260.1,
+        "max_gap_mm": 321.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 48898.61148925266
+      },
+      "b_a": {
+        "min_gap_mm": -753.3999824523926,
+        "max_gap_mm": -646.2999824523909,
+        "contact_mm2": 0.0,
+        "projection_mm2": 48898.61148925279
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_D1BN",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 906.3999824523926,
+        "max_gap_mm": 967.5999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 48378.541932884174
+      },
+      "b_a": {
+        "min_gap_mm": -1399.6999649047852,
+        "max_gap_mm": -1292.5999649047835,
+        "contact_mm2": 0.0,
+        "projection_mm2": 48378.54193288373
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_C1",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 321.3,
+        "max_gap_mm": 321.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.38945932549
+      },
+      "b_a": {
+        "min_gap_mm": -753.3999824523926,
+        "max_gap_mm": -646.2999824523918,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.38945932548
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_C1",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 967.5999824523926,
+        "max_gap_mm": 967.5999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.416577900654
+      },
+      "b_a": {
+        "min_gap_mm": -1399.6999649047852,
+        "max_gap_mm": -1292.5999649047844,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.41657790065
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_X2",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 107.10000000000001,
+        "max_gap_mm": 252.45000000000002,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20600.617438387435
+      },
+      "b_a": {
+        "min_gap_mm": -646.2999824523926,
+        "max_gap_mm": -432.0999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20600.617438387475
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_X2",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 753.3999824523926,
+        "max_gap_mm": 898.7499824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20369.158196946948
+      },
+      "b_a": {
+        "min_gap_mm": -1292.599964904785,
+        "max_gap_mm": -1078.3999649047853,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20369.158196946933
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_Y2",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 107.0999999145046,
+        "max_gap_mm": 183.60000000000002,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20600.62240974484
+      },
+      "b_a": {
+        "min_gap_mm": -646.2999824523926,
+        "max_gap_mm": -432.0999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20600.622409744894
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_Y2",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 753.3999823668972,
+        "max_gap_mm": 829.8999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20369.16316830427
+      },
+      "b_a": {
+        "min_gap_mm": -1292.599964904785,
+        "max_gap_mm": -1078.3999649047853,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20369.163168304283
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_B2",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 0.0,
+        "max_gap_mm": 321.30000022798777,
+        "contact_mm2": 101553.41565987948,
+        "projection_mm2": 174121.61657339282
+      },
+      "b_a": {
+        "min_gap_mm": -646.2999824523926,
+        "max_gap_mm": -432.09996786117557,
+        "contact_mm2": 0.0,
+        "projection_mm2": 174121.6165733928
+      },
+      "volume_mm3": 0
+    },
+    {
+      "a": "NW_B2",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 646.2999824523926,
+        "max_gap_mm": 967.6000991821289,
+        "contact_mm2": 0.0,
+        "projection_mm2": 174121.61657339238
+      },
+      "b_a": {
+        "min_gap_mm": -1292.599964904785,
+        "max_gap_mm": -1078.399950313568,
+        "contact_mm2": 0.0,
+        "projection_mm2": 174121.61657339238
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_D2BN",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -61.2,
+        "max_gap_mm": 61.2,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32045.930858035925
+      },
+      "b_a": {
+        "min_gap_mm": -432.0999824523926,
+        "max_gap_mm": -324.9999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 32045.930858035914
+      },
+      "volume_mm3": 297949.4319550785
+    },
+    {
+      "a": "NW_D2BN",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 585.0999824523926,
+        "max_gap_mm": 707.4999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 31940.222110395105
+      },
+      "b_a": {
+        "min_gap_mm": -1078.3999649047853,
+        "max_gap_mm": -971.2999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 31940.222110395138
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_C2",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 0.0,
+        "max_gap_mm": 0.0,
+        "contact_mm2": 24694.38945932549,
+        "projection_mm2": 24694.38945932549
+      },
+      "b_a": {
+        "min_gap_mm": -432.0999824523926,
+        "max_gap_mm": -324.99998245239175,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.38945932548
+      },
+      "volume_mm3": 0
+    },
+    {
+      "a": "NW_C2",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 646.2999824523926,
+        "max_gap_mm": 646.2999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.416577900654
+      },
+      "b_a": {
+        "min_gap_mm": -1078.3999649047853,
+        "max_gap_mm": -971.2999649047844,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.41657790065
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_XF01",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -214.20000000000002,
+        "max_gap_mm": -107.10000000000001,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.1412650649
+      },
+      "b_a": {
+        "min_gap_mm": -324.9999824523926,
+        "max_gap_mm": -324.9999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.14126506491
+      },
+      "volume_mm3": 3121249.7953967056
+    },
+    {
+      "a": "NW_XF01",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 432.0999824523926,
+        "max_gap_mm": 539.1999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "b_a": {
+        "min_gap_mm": -971.2999649047852,
+        "max_gap_mm": -971.2999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289057
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_YF01",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -214.20000000000002,
+        "max_gap_mm": -214.20000000000002,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.14126506503
+      },
+      "b_a": {
+        "min_gap_mm": -324.9999824523926,
+        "max_gap_mm": -217.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265065016
+      },
+      "volume_mm3": 3121249.795396726
+    },
+    {
+      "a": "NW_YF01",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 432.0999824523926,
+        "max_gap_mm": 432.0999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289062
+      },
+      "b_a": {
+        "min_gap_mm": -971.2999649047852,
+        "max_gap_mm": -864.1999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_XF02",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -535.5,
+        "max_gap_mm": -390.15000000000003,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064878
+      },
+      "b_a": {
+        "min_gap_mm": -3.6999824523925784,
+        "max_gap_mm": -3.6999824523925784,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.14126506491
+      },
+      "volume_mm3": 75254.46577747496
+    },
+    {
+      "a": "NW_XF02",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 110.79998245239258,
+        "max_gap_mm": 256.1499824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.824462890676
+      },
+      "b_a": {
+        "min_gap_mm": -649.9999649047852,
+        "max_gap_mm": -649.9999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289057
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_YF02",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -535.5,
+        "max_gap_mm": -459.0,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064885
+      },
+      "b_a": {
+        "min_gap_mm": -3.6999824523925784,
+        "max_gap_mm": 65.15001754760742,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265065016
+      },
+      "volume_mm3": 32575.3145446714
+    },
+    {
+      "a": "NW_YF02",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 110.79998245239258,
+        "max_gap_mm": 187.29998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289049
+      },
+      "b_a": {
+        "min_gap_mm": -649.9999649047852,
+        "max_gap_mm": -581.1499649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_XF03",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -856.8000000000001,
+        "max_gap_mm": -711.45,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064878
+      },
+      "b_a": {
+        "min_gap_mm": 317.6000175476074,
+        "max_gap_mm": 317.6000175476074,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.14126506491
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_XF03",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -210.50001754760743,
+        "max_gap_mm": -65.15001754760742,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.824462890676
+      },
+      "b_a": {
+        "min_gap_mm": -328.6999649047852,
+        "max_gap_mm": -328.6999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289057
+      },
+      "volume_mm3": 2115050.269537559
+    },
+    {
+      "a": "NW_YF03",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -856.8000000000001,
+        "max_gap_mm": -780.3000000000001,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064885
+      },
+      "b_a": {
+        "min_gap_mm": 317.6000175476074,
+        "max_gap_mm": 386.45001754760744,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265065016
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_YF03",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -210.50001754760743,
+        "max_gap_mm": -134.00001754760743,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289049
+      },
+      "b_a": {
+        "min_gap_mm": -328.6999649047852,
+        "max_gap_mm": -259.84996490478517,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 2216055.9707562258
+    },
+    {
+      "a": "NW_XF05",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -795.6,
+        "max_gap_mm": -650.25,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35442.0076552269
+      },
+      "b_a": {
+        "min_gap_mm": 256.40001754760743,
+        "max_gap_mm": 256.40001754760743,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35442.00765522695
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_XF05",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -149.30001754760744,
+        "max_gap_mm": -3.950017547607422,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35153.05128249056
+      },
+      "b_a": {
+        "min_gap_mm": -389.8999649047852,
+        "max_gap_mm": -389.8999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35153.0512824905
+      },
+      "volume_mm3": 1410865.7126978445
+    },
+    {
+      "a": "NW_YF05",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -795.6,
+        "max_gap_mm": -719.1,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35442.007655226655
+      },
+      "b_a": {
+        "min_gap_mm": 256.40001754760743,
+        "max_gap_mm": 325.25001754760746,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35442.00765522654
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_YF05",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -149.30001754760744,
+        "max_gap_mm": -72.80001754760742,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35153.05128249048
+      },
+      "b_a": {
+        "min_gap_mm": -389.8999649047852,
+        "max_gap_mm": -321.04996490478516,
+        "contact_mm2": 0.0,
+        "projection_mm2": 35153.05128249051
+      },
+      "volume_mm3": 3021117.6453534183
+    },
+    {
+      "a": "NW_XF06",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -1178.1000000000001,
+        "max_gap_mm": -1071.0,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.1412650649
+      },
+      "b_a": {
+        "min_gap_mm": 638.9000175476075,
+        "max_gap_mm": 638.9000175476075,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064954
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_XF06",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -531.8000175476075,
+        "max_gap_mm": -424.70001754760744,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "b_a": {
+        "min_gap_mm": -7.399964904785157,
+        "max_gap_mm": -7.399964904785157,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 148908.1948105425
+    },
+    {
+      "a": "NW_YF06",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -1178.1000000000001,
+        "max_gap_mm": -1178.1000000000001,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064998
+      },
+      "b_a": {
+        "min_gap_mm": 638.9000175476075,
+        "max_gap_mm": 746.0000175476075,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265065016
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_YF06",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -531.8000175476075,
+        "max_gap_mm": -531.8000175476075,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.824462890563
+      },
+      "b_a": {
+        "min_gap_mm": -7.399964904785157,
+        "max_gap_mm": 99.70003509521484,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 63769.70963038638
+    },
+    {
+      "a": "NW_XF08",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -1653.5453521728516,
+        "max_gap_mm": -1361.7,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.1412650649
+      },
+      "b_a": {
+        "min_gap_mm": 853.1000175476074,
+        "max_gap_mm": 853.1000175476074,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064954
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_XF08",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -1007.245369720459,
+        "max_gap_mm": -715.4000175476075,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "b_a": {
+        "min_gap_mm": 206.80003509521487,
+        "max_gap_mm": 206.80003509521487,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_YF08",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -1647.3911270141602,
+        "max_gap_mm": -1587.1791262342595,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064998
+      },
+      "b_a": {
+        "min_gap_mm": 853.1000175476074,
+        "max_gap_mm": 1036.7000175476076,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20339.141265064944
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_YF08",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -1001.0911445617676,
+        "max_gap_mm": -941.1768666934222,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.824462890563
+      },
+      "b_a": {
+        "min_gap_mm": 206.80003509521487,
+        "max_gap_mm": 390.4000350952149,
+        "contact_mm2": 0.0,
+        "projection_mm2": 20122.82446289063
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_R1X",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -153.0,
+        "max_gap_mm": -45.900000000000006,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413925
+      },
+      "b_a": {
+        "min_gap_mm": -386.1999824523926,
+        "max_gap_mm": -171.99998245239433,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.858764139244
+      },
+      "volume_mm3": 2515506.894112623
+    },
+    {
+      "a": "NW_R1X",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 493.2999824523926,
+        "max_gap_mm": 600.3999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34157.800005578574
+      },
+      "b_a": {
+        "min_gap_mm": -1032.4999649047852,
+        "max_gap_mm": -818.299964904787,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34157.800005578574
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_I3XM",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -321.3,
+        "max_gap_mm": -321.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 165.35799207620522
+      },
+      "b_a": {
+        "min_gap_mm": -74.03239287180757,
+        "max_gap_mm": -64.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 165.357992076195
+      },
+      "volume_mm3": 10617.78202874127
+    },
+    {
+      "a": "NW_I3XM",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 324.9999824523926,
+        "max_gap_mm": 324.9999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 140.64543870092172
+      },
+      "b_a": {
+        "min_gap_mm": -719.5959369393175,
+        "max_gap_mm": -711.1999649047851,
+        "contact_mm2": 0.0,
+        "projection_mm2": 140.64543870091975
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_R2X",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -474.3,
+        "max_gap_mm": -367.20000000000005,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413925
+      },
+      "b_a": {
+        "min_gap_mm": -64.89998245239258,
+        "max_gap_mm": 149.30001754760568,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413932
+      },
+      "volume_mm3": 2190973.2900001295
+    },
+    {
+      "a": "NW_R2X",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 171.99998245239257,
+        "max_gap_mm": 279.09998245239257,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34157.800005578574
+      },
+      "b_a": {
+        "min_gap_mm": -711.1999649047851,
+        "max_gap_mm": -496.9999649047869,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34157.800005578574
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_R1Y",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -153.0,
+        "max_gap_mm": -113.22002334594727,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413887
+      },
+      "b_a": {
+        "min_gap_mm": -386.1999824523926,
+        "max_gap_mm": -171.99998245239607,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413886
+      },
+      "volume_mm3": 3927386.1805277937
+    },
+    {
+      "a": "NW_R1Y",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 493.2999824523926,
+        "max_gap_mm": 533.0799591064454,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34157.80000557856
+      },
+      "b_a": {
+        "min_gap_mm": -1032.4999649047852,
+        "max_gap_mm": -818.2999649047887,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34157.800005578516
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_I3YM",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -321.3,
+        "max_gap_mm": -321.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 165.35799207615105
+      },
+      "b_a": {
+        "min_gap_mm": -74.0322290506469,
+        "max_gap_mm": -64.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 165.35799207615074
+      },
+      "volume_mm3": 10617.765644303288
+    },
+    {
+      "a": "NW_I3YM",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 324.9999824523926,
+        "max_gap_mm": 324.9999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 140.6454387009071
+      },
+      "b_a": {
+        "min_gap_mm": -719.5957471038851,
+        "max_gap_mm": -711.1999649047851,
+        "contact_mm2": 0.0,
+        "projection_mm2": 140.64543870091856
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_R2Y",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -474.3,
+        "max_gap_mm": -434.52002334594727,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413887
+      },
+      "b_a": {
+        "min_gap_mm": -64.89998245239258,
+        "max_gap_mm": 149.30001754760394,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34434.85876413886
+      },
+      "volume_mm3": 693735.6933784828
+    },
+    {
+      "a": "NW_R2Y",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 171.99998245239257,
+        "max_gap_mm": 211.77995910644532,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34157.80000557856
+      },
+      "b_a": {
+        "min_gap_mm": -711.1999649047851,
+        "max_gap_mm": -496.99996490478867,
+        "contact_mm2": 0.0,
+        "projection_mm2": 34157.800005578516
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_I3B",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -321.3,
+        "max_gap_mm": -260.1,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49388.79081285306
+      },
+      "b_a": {
+        "min_gap_mm": -171.99998245239257,
+        "max_gap_mm": -64.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49388.79081285302
+      },
+      "volume_mm3": 3727433.099795045
+    },
+    {
+      "a": "NW_I3B",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 324.9999824523926,
+        "max_gap_mm": 386.1999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49048.83315580136
+      },
+      "b_a": {
+        "min_gap_mm": -818.2999649047852,
+        "max_gap_mm": -711.1999649047851,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49048.8331558013
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_I4B",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -642.6,
+        "max_gap_mm": -581.4,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49388.79081285306
+      },
+      "b_a": {
+        "min_gap_mm": 149.30001754760744,
+        "max_gap_mm": 256.40001754760743,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49388.79081285302
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_I4B",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 3.6999824523925784,
+        "max_gap_mm": 64.89998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49048.83315580136
+      },
+      "b_a": {
+        "min_gap_mm": -496.9999649047852,
+        "max_gap_mm": -389.8999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 49048.8331558013
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_C3",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -321.3,
+        "max_gap_mm": -321.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.38945932549
+      },
+      "b_a": {
+        "min_gap_mm": -110.79998245239258,
+        "max_gap_mm": -3.699982452390839,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.38945932548
+      },
+      "volume_mm3": 1714741.5372984451
+    },
+    {
+      "a": "NW_C3",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 324.9999824523926,
+        "max_gap_mm": 324.9999824523926,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.416577900654
+      },
+      "b_a": {
+        "min_gap_mm": -757.0999649047852,
+        "max_gap_mm": -649.9999649047835,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.41657790065
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_C4",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -642.6,
+        "max_gap_mm": -642.6,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.38945932549
+      },
+      "b_a": {
+        "min_gap_mm": 210.50001754760743,
+        "max_gap_mm": 317.6000175476092,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.38945932548
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_C4",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 3.6999824523925784,
+        "max_gap_mm": 3.6999824523925784,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.416577900654
+      },
+      "b_a": {
+        "min_gap_mm": -435.79996490478516,
+        "max_gap_mm": -328.6999649047834,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.41657790065
+      },
+      "volume_mm3": 0
+    },
+    {
+      "a": "NW_C6",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -1025.1000000000001,
+        "max_gap_mm": -963.9000000000001,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.389459325455
+      },
+      "b_a": {
+        "min_gap_mm": 531.8000175476075,
+        "max_gap_mm": 638.9000175476092,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24694.389459325477
+      },
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "NW_C6",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -378.80001754760747,
+        "max_gap_mm": -317.6000175476074,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.416577900676
+      },
+      "b_a": {
+        "min_gap_mm": -114.49996490478516,
+        "max_gap_mm": -7.399964904783417,
+        "contact_mm2": 0.0,
+        "projection_mm2": 24524.41657790065
+      },
+      "volume_mm3": 1724367.8175254853
+    },
+    {
+      "a": "NW_BA1",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -948.6000000000009,
+        "max_gap_mm": -535.5,
+        "contact_mm2": 0.0,
+        "projection_mm2": 164581.68662354004
+      },
+      "b_a": {
+        "min_gap_mm": 120.23816516920925,
+        "max_gap_mm": 426.4090576171875,
+        "contact_mm2": 0.0,
+        "projection_mm2": 164581.6866235401
+      },
+      "volume_mm3": 0
+    },
+    {
+      "a": "NW_BA1",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -302.3000175476083,
+        "max_gap_mm": 110.79998245239258,
+        "contact_mm2": 0.0,
+        "projection_mm2": 164581.68662354007
+      },
+      "b_a": {
+        "min_gap_mm": -526.0618172831834,
+        "max_gap_mm": -219.89092483520508,
+        "contact_mm2": 0.0,
+        "projection_mm2": 164581.68662354007
+      },
+      "volume_mm3": 29156922.987685416
+    },
+    {
+      "a": "NW_BA2",
+      "b": "A15R01_LOWER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -948.6,
+        "max_gap_mm": -818.4946254193783,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102626.5488908411
+      },
+      "b_a": {
+        "min_gap_mm": 426.23909900709987,
+        "max_gap_mm": 579.1983605571091,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102626.5488908411
+      },
+      "volume_mm3": 0
+    },
+    {
+      "a": "NW_BA2",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": -302.3000175476074,
+        "max_gap_mm": -172.1946429669857,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102626.5488908411
+      },
+      "b_a": {
+        "min_gap_mm": -220.06088344529272,
+        "max_gap_mm": -67.10162189528346,
+        "contact_mm2": 0.0,
+        "projection_mm2": 102626.5488908411
+      },
+      "volume_mm3": 11130786.64530229
+    },
+    {
+      "a": "A15R01_LOWER_GAUGE",
+      "b": "A15R01_UPPER_GAUGE",
+      "a_b": {
+        "min_gap_mm": 321.3,
+        "max_gap_mm": 321.3,
+        "contact_mm2": 0.0,
+        "projection_mm2": 869306.0092022809
+      },
+      "b_a": {
+        "min_gap_mm": -971.2999649047852,
+        "max_gap_mm": -971.2999649047852,
+        "contact_mm2": 0.0,
+        "projection_mm2": 869306.0092022805
+      },
+      "volume_mm3": 0.0
+    }
+  ]
+}
